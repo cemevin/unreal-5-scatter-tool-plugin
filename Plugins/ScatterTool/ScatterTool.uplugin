@@ -1,0 +1,25 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "ScatterTool",
+	"Description": "A plugin to scatter selected actor class around the map.",
+	"Category": "",
+	"CreatedBy": "Erdogan Cem Evin",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+	{
+		"Name": "ScatterTool",
+		"Type": "Editor",
+		"LoadingPhase": "Default"
+	}],
+	"Plugins": [
+	]
+}
+
