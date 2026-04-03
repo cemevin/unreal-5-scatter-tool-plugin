@@ -4,6 +4,11 @@ A custom editor mode plugin for Unreal Engine 5 that lets you paint and scatter 
 
 Built as a portfolio piece to demonstrate Unreal editor tooling: custom `FEdMode`, Slate UI, viewport interaction, and undo/redo integration.
 
+## Video Demonstration
+
+Click the image below to watch a video demonstration of the plugin:
+[![Watch the video](screenshot.png)](https://youtu.be/y3DgjH169tE)
+
 ---
 
 ## Features
@@ -49,11 +54,10 @@ ScatterTool/
 
 **Key design decisions:**
 
-- `FEdMode` over `UEdMode` — legacy but stable API, better documented, matches the Foliage mode pattern
+- `FEdMode` over `UEdMode` — legacy but stable API, better documented
 - `FScatterSettings` as a plain struct (no `UObject`) — kept simple, shared by raw pointer between the mode and toolkit
 - Rejection sampling for uniform circle distribution — samples X/Y in `[-r, r]` and discards points outside the circle, giving true uniform density vs polar sampling which clusters toward the centre
-- Bounding box placement — `GetActorBounds` after spawn, offset along world Z (or hit normal if align-to-normal) to sit flush on surface
-- Quaternion yaw around normal — `FQuat(Hit.Normal, angle) * baseRotation` for correct rotation around an arbitrary axis on slopes
+- Bounding box placement — Correctly identify floor distance and adjust actor location accordingly
 
 ---
 
